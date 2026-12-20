@@ -1,0 +1,13 @@
+# I Love Purchasing language file - en_US
+Module500912Name = I Love Purchasing
+Module500912Desc = AI purchasing and reorder forecasting connector for Dolibarr ERP/CRM.
+ILovePurchasingDesc = Connect Dolibarr products, stock, suppliers, and supplier orders to I Love Purchasing.
+ILovePurchasingDescLong = Connect Dolibarr ERP/CRM to I Love Purchasing for demand forecasting, safety stock, vendor lead times, reorder proposals, and remote MCP workflows in ChatGPT, Claude, Copilot, or Cursor. Free under $5M/yr in annual POs.
+ILovePurchasingSetup = I Love Purchasing Setup
+ILovePurchasingSetupIntro = Link your Dolibarr ERP/CRM instance to I Love Purchasing using Dolibarr's native REST API module.
+ILovePurchasingStep1 = Enable the built-in Dolibarr REST API module (Home -> Setup -> Modules -> API/Web Services).
+ILovePurchasingStep2 = Generate a Dolibarr API Key on a dedicated purchasing user card.
+ILovePurchasingStep3 = Click "Connect Dolibarr" below to link your Dolibarr API URL and API key in I Love Purchasing.
+ILovePurchasingConnectButton = Connect Dolibarr to I Love Purchasing
+ILovePurchasingGuideButton = Read Dolibarr Purchasing Guide
+ILovePurchasingDisclaimer = Independent third-party integration by I Love Purchasing (Lancaster Agentic LLC) - not affiliated with or endorsed by Dolibarr Association.
